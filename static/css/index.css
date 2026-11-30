@@ -479,6 +479,18 @@ body {
   text-decoration-color: var(--glacier);
 }
 
+.news-item a {
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.news-item a:hover {
+  color: var(--steel);
+  text-decoration: underline;
+  text-decoration-color: var(--glacier);
+}
+
 /* ---- Research Interest Tags ---- */
 .research-tag {
   display: inline-block;
